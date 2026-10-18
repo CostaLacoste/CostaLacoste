@@ -36,13 +36,13 @@
 
 
 ### React:
-* [Wedding](https://costalacoste.github.io/Wedding/) Code: https://github.com/CostaLacoste/Wedding
 * [Chat](https://frontend-project-11-nine-blue.vercel.app/) Code: https://github.com/CostaLacoste/frontend-project-11
 * [Tip Tap Toe](https://CostaLacoste.github.io/Tic-Tac-Toe) Code: https://github.com/CostaLacoste/Tic-Tac-Toe
 * [Qiuz app](https://costalacoste.github.io/Quiz-app/) Code: https://github.com/CostaLacoste/Quiz-app
 * [Weather app](https://costalacoste.github.io/Weather-app/) Code: https://github.com/CostaLacoste/Weather-app
 
 ### Full-Stack projects:
+* [Wedding](https://costalacoste.github.io/Wedding/) Code: https://github.com/CostaLacoste/Wedding
 * [Perfume e-shop](https://unique-basbousa-c4e8ef.netlify.app/) Code: https://github.com/CostaLacoste/e-commerce
 * [Food delivery website](https://costalacoste.github.io/Food-delivery-website/) Code: https://github.com/CostaLacoste/Food-delivery-website
 
