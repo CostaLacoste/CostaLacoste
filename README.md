@@ -45,6 +45,7 @@
 * [Wedding](https://costalacoste.github.io/Wedding/) Code: https://github.com/CostaLacoste/Wedding
 * [Perfume e-shop](https://unique-basbousa-c4e8ef.netlify.app/) Code: https://github.com/CostaLacoste/e-commerce
 * [Food delivery website](https://costalacoste.github.io/Food-delivery-website/) Code: https://github.com/CostaLacoste/Food-delivery-website
+* [Kanban Board](https://kanban-board-two-amber.vercel.app/) Code: https://github.com/CostaLacoste/kanban-board
 
 ### Data analysis:
 * [Data exploration scoring](https://github.com/CostaLacoste/Data-exploration-for-financial-scoring)
