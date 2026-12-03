@@ -41,6 +41,10 @@
 * [Qiuz app](https://costalacoste.github.io/Quiz-app/) Code: https://github.com/CostaLacoste/Quiz-app
 * [Weather app](https://costalacoste.github.io/Weather-app/) Code: https://github.com/CostaLacoste/Weather-app
 
+### C#:
+  Console apps:
+  * [Resourses Simulator Control](https://github.com/CostaLacoste/ResoursesSimulatorControl)
+
 ### Full-Stack projects:
 * [Wedding](https://costalacoste.github.io/Wedding/) Code: https://github.com/CostaLacoste/Wedding
 * [Perfume e-shop](https://unique-basbousa-c4e8ef.netlify.app/) Code: https://github.com/CostaLacoste/e-commerce
