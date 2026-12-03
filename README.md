@@ -44,6 +44,7 @@
 ### C#:
   Console apps:
   * [Resourses Simulator Control](https://github.com/CostaLacoste/ResoursesSimulatorControl)
+  * [Hangman Game](https://github.com/CostaLacoste/HangmanGame)
 
 ### Full-Stack projects:
 * [Wedding](https://costalacoste.github.io/Wedding/) Code: https://github.com/CostaLacoste/Wedding
